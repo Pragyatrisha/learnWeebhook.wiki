@@ -1,1 +1,1 @@
-Welcome to the learnWeebhook wiki!
+Hi, There learnWeebhook wiki!
